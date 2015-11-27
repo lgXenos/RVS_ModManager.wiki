@@ -1,1 +1,1 @@
-Welcome to the ModManager wiki!
+Welcome to the RVS_ModManager wiki!
